@@ -1,10 +1,10 @@
 /* Service worker: precache the app shell so it works offline after the first load. */
-const VERSION = '20261127013155';
+const VERSION = '20261127020441';
 const CACHE = 'kangaeru-shukan-' + VERSION;
 const PRECACHE = [
   "./",
   "./index.html",
-  "./assets/app-GTFQTRF4.js",
+  "./assets/app-3XBR26NS.js",
   "./assets/app-WMSNO4SB.css",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
